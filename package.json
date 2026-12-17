@@ -1,0 +1,14 @@
+{
+  "name": "m3u-toolkit",
+  "version": "1.0.0",
+  "description": "Read, analyze, clean, split, merge and convert M3U playlists and Xtream Codes links. No dependencies.",
+  "main": "m3u-toolkit.js",
+  "bin": { "m3u-toolkit": "cli.js" },
+  "scripts": { "test": "node --test test.js" },
+  "keywords": ["m3u", "m3u8", "playlist", "xtream", "xtream-codes", "epg", "xmltv", "parser"],
+  "homepage": "https://xtreamcube.shop/iptv-tools/",
+  "repository": { "type": "git", "url": "https://github.com/xtreamcube/m3u-toolkit.git" },
+  "author": "XtreamCube (now XtreamGate)",
+  "license": "MIT",
+  "engines": { "node": ">=18" }
+}
