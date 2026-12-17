@@ -1,0 +1,9 @@
+#EXTM3U x-tvg-url="http://example.com/epg.xml"
+#EXTINF:-1 tvg-id="demo.news" tvg-logo="http://example.com/logo-news.png" group-title="News",Demo News
+http://example.com/live/demo-news.ts
+#EXTINF:-1 tvg-id="demo.sport" group-title="Sports",Demo Sport
+http://example.com/live/demo-sport.ts
+#EXTINF:-1 tvg-id="demo.sport" group-title="Sports",Demo Sport (duplicate)
+http://example.com/live/demo-sport.ts
+#EXTINF:-1 group-title="Movies, Classics",Demo Movie
+http://example.com/movie/demo-movie.mp4

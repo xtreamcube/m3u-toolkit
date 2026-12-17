@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="demo">
+  <channel id="demo.news"><display-name>Demo News</display-name></channel>
+  <channel id="DemoSport.tv"><display-name>Demo Sport</display-name></channel>
+  <programme start="20300101180000 +0000" stop="20300101190000 +0000" channel="demo.news"><title>Evening news</title></programme>
+  <programme start="20300101190000 +0000" stop="20300101210000 +0000" channel="DemoSport.tv"><title>Match of the day</title></programme>
+</tv>
